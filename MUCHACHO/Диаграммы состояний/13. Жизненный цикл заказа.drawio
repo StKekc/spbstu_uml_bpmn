@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="1"><diagram name="13 · Жизненный цикл заказа" id="team09-13">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1620" pageHeight="1010" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="p13_1161" parent="0" value="Модель" visible="1" />
+        <mxCell id="p13_1157" parent="0" value="Рамка" visible="1" style="locked=1;" />
+        <mxCell id="p13_1158" parent="p13_1157" vertex="1" style="shape=umlFrame;html=0;whiteSpace=wrap;rounded=0;strokeColor=#173248;strokeWidth=2;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;width=478;height=53;pointerEvents=0;" value="">
+          <mxGeometry x="18" y="18" width="1584" height="974" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1159" parent="p13_1157" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#173248;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="state machine Жизненный цикл заказа">
+          <mxGeometry x="34" y="21" width="442" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1160" parent="p13_1157" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=14;fontColor=#086B66;fontStyle=1;align=right;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="MUCHACHO     /     КОМАНДА  09      •      13">
+          <mxGeometry x="1265" y="28" width="312" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1162" parent="p13_1161" vertex="1" style="shape=ellipse;html=0;whiteSpace=wrap;rounded=0;strokeColor=#142D42;strokeWidth=1;fillColor=#142D42;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="111" y="266" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1163" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFF2D8;fontFamily=Arial;fontSize=18;fontColor=#142D42;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;arcSize=32;" value="">
+          <mxGeometry x="252.5" y="206" width="539" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1164" parent="p13_1163" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#895310;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="Ожидает оплаты   (pending)">
+          <mxGeometry x="5" y="4" width="529" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1165" parent="p13_1163" edge="1" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#895310;strokeWidth=1.2;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="46" as="sourcePoint" />
+            <mxPoint x="539" y="46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13_1166" parent="p13_1163" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="начатьОплату() [первая попытка] / создатьПопытку()">
+          <mxGeometry x="12" y="54" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1167" parent="p13_1163" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="оплатаОтклонена(id, код) [активна(id)] / записатьОтказ(id, код)">
+          <mxGeometry x="12" y="79" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1168" parent="p13_1163" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="повторитьОплату() [последняя отклонена] / создатьПопытку()">
+          <mxGeometry x="12" y="104" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1169" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#E2F4F0;fontFamily=Arial;fontSize=18;fontColor=#142D42;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;arcSize=32;" value="">
+          <mxGeometry x="1036" y="231" width="430" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1170" parent="p13_1169" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#086B66;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="Оплачен   (paid)">
+          <mxGeometry x="5" y="4" width="420" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1171" parent="p13_1169" edge="1" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#086B66;strokeWidth=1.2;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="46" as="sourcePoint" />
+            <mxPoint x="430" y="46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13_1172" parent="p13_1169" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="entry / передатьНаКухнюИУведомитьПосетителя()">
+          <mxGeometry x="12" y="54" width="406" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1173" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#142D42;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;arcSize=32;" value="">
+          <mxGeometry x="1036" y="586" width="430" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1174" parent="p13_1173" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="Готовится   (cooking)">
+          <mxGeometry x="5" y="4" width="420" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1175" parent="p13_1173" edge="1" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#254F76;strokeWidth=1.2;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="46" as="sourcePoint" />
+            <mxPoint x="430" y="46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13_1176" parent="p13_1173" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="entry / уведомитьПосетителя()">
+          <mxGeometry x="12" y="54" width="406" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1177" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#E2F4F0;fontFamily=Arial;fontSize=18;fontColor=#142D42;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;arcSize=32;" value="">
+          <mxGeometry x="252.5" y="586" width="539" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1178" parent="p13_1177" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#086B66;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="Готов   (ready)">
+          <mxGeometry x="5" y="4" width="529" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1179" parent="p13_1177" edge="1" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#086B66;strokeWidth=1.2;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="46" as="sourcePoint" />
+            <mxPoint x="539" y="46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13_1180" parent="p13_1177" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="entry / уведомитьПосетителяИНаправитьНаВыдачу()">
+          <mxGeometry x="12" y="54" width="515" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1181" parent="p13_1161" edge="1" source="p13_1162" target="p13_1163" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=open;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.5;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1182" parent="p13_1161" edge="1" source="p13_1163" target="p13_1169" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=open;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.5;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1183" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#173248;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="оплатаПодтверждена(id)&#10;[активна(id)]&#10;/ записатьУспех(id)">
+          <mxGeometry x="818" y="190.5" width="184" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1184" parent="p13_1161" edge="1" source="p13_1169" target="p13_1173" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=open;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=1;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1185" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=16;fontColor=#173248;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="принятьВРаботу(сотрудник)&#10;/ записатьСтатус(cooking)">
+          <mxGeometry x="1141" y="429" width="220" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1186" parent="p13_1161" edge="1" source="p13_1173" target="p13_1177" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=open;endFill=0;startFill=1;startSize=11;endSize=11;dashed=0;dashPattern=6 4;jettySize=0;exitX=0;exitY=0.5;exitPerimeter=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1187" parent="p13_1161" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#173248;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="отметитьГотовность(сотрудник)&#10;/ записатьСтатус(ready)">
+          <mxGeometry x="792.5" y="574" width="233" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1188" parent="p13_1161" vertex="1" style="shape=note;html=0;whiteSpace=wrap;rounded=0;strokeColor=#B39864;strokeWidth=1.15;fillColor=#FFFAED;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;size=15;" value="">
+          <mxGeometry x="120" y="805" width="640" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1189" parent="p13_1188" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#614719;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="{Заказ создаётся при оформлении с непустым составом.&#10;Попытка оплаты относится к тому же заказу. Отказ банка&#10;оставляет заказ в состоянии pending. Успешная оплата&#10;переводит заказ в paid только один раз.}">
+          <mxGeometry x="12" y="4" width="610" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1190" parent="p13_1161" vertex="1" style="shape=note;html=0;whiteSpace=wrap;rounded=0;strokeColor=#B39864;strokeWidth=1.15;fillColor=#FFFAED;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;size=15;" value="">
+          <mxGeometry x="859" y="805" width="636" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="p13_1191" parent="p13_1190" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#614719;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="Автомат охватывает обработку до готовности заказа.&#10;Состояние ready сохраняется для просмотра посетителем.&#10;Физическое получение блюда находится за границами&#10;моделируемого процесса.">
+          <mxGeometry x="12" y="4" width="606" height="115" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

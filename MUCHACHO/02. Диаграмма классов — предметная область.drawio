@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" pages="1"><diagram name="02 · Предметная область" id="team09-02">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1630" pageHeight="1510" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="p02_51" parent="0" value="Модель" visible="1" />
+        <mxCell id="p02_47" parent="0" value="Рамка" visible="1" style="locked=1;" />
+        <mxCell id="p02_48" parent="p02_47" vertex="1" style="shape=umlFrame;html=0;whiteSpace=wrap;rounded=0;strokeColor=#173248;strokeWidth=2;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;width=563;height=53;pointerEvents=0;" value="">
+          <mxGeometry x="18" y="18" width="1594" height="1474" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_49" parent="p02_47" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#173248;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="class Модель предметной области ресторана">
+          <mxGeometry x="34" y="21" width="527" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_50" parent="p02_47" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=14;fontColor=#086B66;fontStyle=1;align=right;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="MUCHACHO     /     КОМАНДА  09      •      02">
+          <mxGeometry x="1275" y="28" width="312" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_52" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="74" y="133" width="354" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_53" parent="p02_52" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="ПозицияКорзины">
+          <mxGeometry x="0" y="0" width="354" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_54" parent="p02_52" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="количество : Integer">
+          <mxGeometry x="11" y="49" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_55" parent="p02_52" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="ценаНаМоментВыбора : Decimal">
+          <mxGeometry x="11" y="72" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_56" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="616" y="100" width="352" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_57" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Блюдо">
+          <mxGeometry x="0" y="0" width="352" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_58" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="название : String">
+          <mxGeometry x="11" y="49" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_59" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="описание : String">
+          <mxGeometry x="11" y="72" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_60" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="ценаБазовая : Decimal">
+          <mxGeometry x="11" y="95" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_61" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="доступно : Boolean">
+          <mxGeometry x="11" y="118" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_62" parent="p02_56" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="вАрхиве : Boolean">
+          <mxGeometry x="11" y="141" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_63" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="1170" y="133" width="373" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_64" parent="p02_63" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="КатегорияБлюда">
+          <mxGeometry x="0" y="0" width="373" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_65" parent="p02_63" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="название : String">
+          <mxGeometry x="11" y="49" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_66" parent="p02_63" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="описание : String">
+          <mxGeometry x="11" y="72" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_67" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="74" y="437" width="354" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_68" parent="p02_67" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Корзина">
+          <mxGeometry x="0" y="0" width="354" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_69" parent="p02_67" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="датаСоздания : DateTime">
+          <mxGeometry x="11" y="49" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_70" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="616" y="413" width="352" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_71" parent="p02_70" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="ПозицияЗаказа">
+          <mxGeometry x="0" y="0" width="352" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_72" parent="p02_70" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="количество : Integer">
+          <mxGeometry x="11" y="49" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_73" parent="p02_70" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="ценаЗаЕдиницу : Decimal">
+          <mxGeometry x="11" y="72" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_74" parent="p02_70" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="/суммаПозиции : Decimal">
+          <mxGeometry x="11" y="95" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_75" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="1170" y="402" width="373" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_76" parent="p02_75" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Ресторан">
+          <mxGeometry x="0" y="0" width="373" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_77" parent="p02_75" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="название : String">
+          <mxGeometry x="11" y="49" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_78" parent="p02_75" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="адрес : String">
+          <mxGeometry x="11" y="72" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_79" parent="p02_75" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="телефон : String">
+          <mxGeometry x="11" y="95" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_80" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="74" y="750" width="354" height="217" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_81" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Пользователь">
+          <mxGeometry x="0" y="0" width="354" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_82" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="идентификатор : Integer">
+          <mxGeometry x="11" y="49" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_83" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="телефон : String">
+          <mxGeometry x="11" y="72" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_84" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="телефонПодтверждён : Boolean">
+          <mxGeometry x="11" y="95" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_85" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="имя : String">
+          <mxGeometry x="11" y="118" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_86" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="датаРождения : Date [0..1]">
+          <mxGeometry x="11" y="141" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_87" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="email : String [0..1]">
+          <mxGeometry x="11" y="164" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_88" parent="p02_80" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="роль : String">
+          <mxGeometry x="11" y="187" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_89" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="616" y="735" width="352" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_90" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#E2F4F0;fontFamily=Arial;fontSize=18;fontColor=#086B66;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Заказ">
+          <mxGeometry x="0" y="0" width="352" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_91" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="идентификатор : Integer">
+          <mxGeometry x="11" y="49" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_92" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="номер : String">
+          <mxGeometry x="11" y="72" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_93" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="датаСоздания : DateTime">
+          <mxGeometry x="11" y="95" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_94" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="статус : СтатусЗаказа">
+          <mxGeometry x="11" y="118" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_95" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="способПолучения : СпособПолучения">
+          <mxGeometry x="11" y="141" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_96" parent="p02_89" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="/итоговаяСумма : Decimal">
+          <mxGeometry x="11" y="164" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_97" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="1170" y="760" width="373" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_98" parent="p02_97" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#254F76;strokeWidth=1.6;fillColor=#E8F1FB;fontFamily=Arial;fontSize=18;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="Столик">
+          <mxGeometry x="0" y="0" width="373" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_99" parent="p02_97" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="номер : String">
+          <mxGeometry x="11" y="49" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_100" parent="p02_97" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="зона : String [0..1]">
+          <mxGeometry x="11" y="72" width="353" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_101" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#173248;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="74" y="1110" width="354" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_102" parent="p02_101" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#173248;strokeWidth=1.6;fillColor=#F3F7FA;fontFamily=Arial;fontSize=18;fontColor=#173248;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="УведомлениеОЗаказе">
+          <mxGeometry x="0" y="0" width="354" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_103" parent="p02_101" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="текст : String">
+          <mxGeometry x="11" y="49" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_104" parent="p02_101" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="времяОтправки : DateTime [0..1]">
+          <mxGeometry x="11" y="72" width="334" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_105" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="616" y="1060" width="352" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_106" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#086B66;strokeWidth=1.6;fillColor=#E2F4F0;fontFamily=Arial;fontSize=18;fontColor=#086B66;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="ПопыткаОплаты">
+          <mxGeometry x="0" y="0" width="352" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_107" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="идентификатор : Integer">
+          <mxGeometry x="11" y="49" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_108" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="сумма : Decimal">
+          <mxGeometry x="11" y="72" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_109" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="метод : String">
+          <mxGeometry x="11" y="95" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_110" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="статус : СтатусПопытки">
+          <mxGeometry x="11" y="118" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_111" parent="p02_105" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="дата : DateTime">
+          <mxGeometry x="11" y="141" width="332" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_112" parent="p02_51" edge="1" source="p02_52" target="p02_56" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.5784313725490197;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5380116959064327;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_113" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="435.5" y="167.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_114" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="588.5" y="167.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_115" parent="p02_51" edge="1" source="p02_56" target="p02_63" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.5380116959064327;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5784313725490197;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_116" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="975.5" y="167.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_117" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="1142.5" y="167.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_118" parent="p02_51" edge="1" source="p02_67" target="p02_52" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=diamondThin;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_119" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="266.5" y="398.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_120" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="259.5" y="240.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_121" parent="p02_51" edge="1" source="p02_80" target="p02_67" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_122" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="266.5" y="723.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_123" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..1">
+          <mxGeometry x="258" y="521.5" width="30" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_124" parent="p02_51" edge="1" source="p02_89" target="p02_70" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=diamondThin;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_125" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="807.5" y="696.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_126" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1..*">
+          <mxGeometry x="800.5" y="543.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_127" parent="p02_51" edge="1" source="p02_70" target="p02_56" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_128" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="800.5" y="386.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_129" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="807.5" y="276.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_130" parent="p02_51" edge="1" source="p02_75" target="p02_63" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_131" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="1372" y="375.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_132" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="1365" y="240.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_133" parent="p02_51" edge="1" source="p02_75" target="p02_97" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=1;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_134" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="1372" y="532.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_135" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="1365" y="733.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_136" parent="p02_51" edge="1" source="p02_80" target="p02_89" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.45622119815668205;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5876288659793815;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_137" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="442.5" y="824.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_138" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="581.5" y="824.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_139" parent="p02_51" edge="1" source="p02_89" target="p02_97" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.5;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.7058823529411765;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_140" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="975.5" y="807.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_141" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..1">
+          <mxGeometry x="1134" y="807.5" width="30" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_142" parent="p02_51" edge="1" source="p02_89" target="p02_75" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=1;exitY=0.17010309278350516;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0;entryY=0.584;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1055" y="768" />
+              <mxPoint x="1055" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_143" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="975.5" y="743.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_144" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="1142.5" y="450.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_145" parent="p02_51" edge="1" source="p02_89" target="p02_105" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=1;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_146" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="807.5" y="934.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_147" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="800.5" y="1033.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_148" parent="p02_51" edge="1" source="p02_89" target="p02_101" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#304B5E;strokeWidth=1.65;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=17;endSize=17;dashed=0;dashPattern=6 4;jettySize=0;exitX=0.17897727272727273;exitY=1;exitPerimeter=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="679" y="1000" />
+              <mxPoint x="520" y="1000" />
+              <mxPoint x="520" y="1161" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p02_149" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="1">
+          <mxGeometry x="694.5" y="934.5" width="13" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_150" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#254F76;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="0..*">
+          <mxGeometry x="435.5" y="1136.5" width="27" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_151" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="блюдо">
+          <mxGeometry x="494" y="202.5" width="56" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_152" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="категория">
+          <mxGeometry x="1028.5" y="202.5" width="79" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_153" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="создаёт">
+          <mxGeometry x="490" y="860.5" width="66" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_154" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="столик">
+          <mxGeometry x="1037.5" y="843.5" width="57" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_155" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=#FFFFFF;fontFamily=Arial;fontSize=15;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="ресторан">
+          <mxGeometry x="1087.5" y="617.5" width="75" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_156" parent="p02_51" vertex="1" style="shape=note;html=0;whiteSpace=wrap;rounded=0;strokeColor=#B39864;strokeWidth=1.15;fillColor=#FFFAED;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;size=15;" value="">
+          <mxGeometry x="1170" y="920" width="373" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_157" parent="p02_156" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#614719;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="{Для заказа в зале указан один столик.&#10;Для заказа с собой столик отсутствует.&#10;Все блюда и столик относятся&#10;к ресторану заказа.}">
+          <mxGeometry x="12" y="4" width="343" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_158" parent="p02_51" vertex="1" style="shape=note;html=0;whiteSpace=wrap;rounded=0;strokeColor=#B39864;strokeWidth=1.15;fillColor=#FFFAED;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;size=15;" value="">
+          <mxGeometry x="1170" y="1090" width="373" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_159" parent="p02_158" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#614719;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="{Для каждого заказа допустима&#10;не более чем одна успешная попытка&#10;оплаты на полную сумму.}">
+          <mxGeometry x="12" y="4" width="343" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_160" parent="p02_51" edge="1" source="p02_158" target="p02_105" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#895310;strokeWidth=1.1;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=1;dashPattern=6 4;jettySize=0;exitX=0;exitY=0.5;exitPerimeter=0;exitDx=0;exitDy=0;entryX=1;entryY=0.48830409356725146;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_161" parent="p02_51" edge="1" source="p02_156" target="p02_97" style="html=0;edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=0;strokeColor=#895310;strokeWidth=1.1;startArrow=none;endArrow=none;endFill=0;startFill=1;startSize=11;endSize=11;dashed=1;dashPattern=6 4;jettySize=0;exitX=0.5;exitY=0;exitPerimeter=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryPerimeter=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_162" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="74" y="1284" width="354" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_163" parent="p02_162" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFF2D8;fontFamily=Arial;fontSize=18;fontColor=#895310;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="«enumeration»&#10;СтатусЗаказа">
+          <mxGeometry x="0" y="0" width="354" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_164" parent="p02_162" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="pending">
+          <mxGeometry x="11" y="64" width="334" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_165" parent="p02_162" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="paid">
+          <mxGeometry x="11" y="84" width="334" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_166" parent="p02_162" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="cooking">
+          <mxGeometry x="11" y="104" width="334" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_167" parent="p02_162" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="ready">
+          <mxGeometry x="11" y="124" width="334" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_168" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="616" y="1284" width="352" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_169" parent="p02_168" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFF2D8;fontFamily=Arial;fontSize=18;fontColor=#895310;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="«enumeration»&#10;СтатусПопытки">
+          <mxGeometry x="0" y="0" width="352" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_170" parent="p02_168" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="pending">
+          <mxGeometry x="11" y="64" width="332" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_171" parent="p02_168" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="success">
+          <mxGeometry x="11" y="84" width="332" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_172" parent="p02_168" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="failed">
+          <mxGeometry x="11" y="104" width="332" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_173" parent="p02_51" vertex="1" style="shape=rectangle;html=0;whiteSpace=wrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFFFFF;fontFamily=Arial;fontSize=17;fontColor=#142D42;fontStyle=0;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="">
+          <mxGeometry x="1170" y="1284" width="373" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_174" parent="p02_173" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=#895310;strokeWidth=1.6;fillColor=#FFF2D8;fontFamily=Arial;fontSize=18;fontColor=#895310;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;" value="«enumeration»&#10;СпособПолучения">
+          <mxGeometry x="0" y="0" width="373" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_175" parent="p02_173" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="dine_in">
+          <mxGeometry x="11" y="64" width="353" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p02_176" parent="p02_173" vertex="1" style="shape=rectangle;html=0;whiteSpace=nowrap;rounded=0;strokeColor=none;strokeWidth=0;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#142D42;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;glass=0;gradientColor=none;connectable=0;" value="takeaway">
+          <mxGeometry x="11" y="84" width="353" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
